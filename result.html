@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%A7%AD%3C/text%3E%3C/svg%3E"
+    />
+    <title>Hasil – Personality Quiz</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="navbar-inner">
+        <a class="brand" href="index.html" aria-label="Kembali ke beranda">
+          <span class="brand-icon" aria-hidden="true">🧭</span>
+          <span class="brand-text">Personality Quiz</span>
+        </a>
+        <nav class="nav-links" aria-label="Menu utama">
+          <a class="nav-link" href="index.html">Beranda</a>
+          <a class="nav-link active" href="quiz.html" aria-current="page">Kuis</a>
+          <a class="nav-link" href="about.html">Tentang</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="page">
+      <!-- Hasil dimasukkan di sini oleh js/result.js (jika alamatnya valid) -->
+      <div class="result" id="result-content" hidden></div>
+
+      <!-- Tampil jika halaman dibuka tanpa hasil yang valid -->
+      <div class="empty-state" id="empty-state" hidden>
+        <h1>Belum ada hasil</h1>
+        <p>Selesaikan kuis terlebih dahulu untuk melihat hasilmu.</p>
+        <a class="btn btn-primary" href="quiz.html">Mulai Kuis</a>
+      </div>
+
+      <noscript>
+        <p class="disclaimer">Halaman ini membutuhkan JavaScript. Aktifkan JavaScript di browser kamu.</p>
+      </noscript>
+    </main>
+
+    <footer class="footer">
+      Personality Quiz – kuis eksplorasi karakter untuk hiburan dan refleksi diri, bukan
+      diagnosis psikologis.
+    </footer>
+
+    <script src="js/personalities.js"></script>
+    <script src="js/questions.js"></script>
+    <script src="js/scoring.js"></script>
+    <script src="js/result.js"></script>
+  </body>
+</html>

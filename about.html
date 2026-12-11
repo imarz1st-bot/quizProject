@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%A7%AD%3C/text%3E%3C/svg%3E"
+    />
+    <title>Tentang – Personality Quiz</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="navbar-inner">
+        <a class="brand" href="index.html" aria-label="Kembali ke beranda">
+          <span class="brand-icon" aria-hidden="true">🧭</span>
+          <span class="brand-text">Personality Quiz</span>
+        </a>
+        <nav class="nav-links" aria-label="Menu utama">
+          <a class="nav-link" href="index.html">Beranda</a>
+          <a class="nav-link" href="quiz.html">Kuis</a>
+          <a class="nav-link active" href="about.html" aria-current="page">Tentang</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="page">
+      <div class="about">
+        <header class="result-header">
+          <span class="eyebrow">Tentang</span>
+          <h1>Bagaimana kuis ini bekerja</h1>
+        </header>
+
+        <section class="prose-card">
+          <h2>Tujuan website</h2>
+          <p>
+            Personality Quiz dibuat sebagai media sederhana untuk mengenali kecenderungan
+            karakteristik diri lewat situasi sehari-hari. Website ini juga menjadi contoh penerapan
+            logika pengolahan jawaban dengan JavaScript, tanpa database, backend, maupun API
+            eksternal.
+          </p>
+        </section>
+
+        <section class="prose-card">
+          <h2>Metode perhitungan: Scoring Algorithm</h2>
+          <ol class="steps-list">
+            <li>Setiap pertanyaan memiliki 4 pilihan, dan setiap pilihan mewakili satu kategori.</li>
+            <li>Setiap jawaban yang dipilih menambah 1 poin untuk kategori tersebut.</li>
+            <li>Skor tiap kategori dihitung terpisah, lalu diubah menjadi persentase.</li>
+            <li>Kategori dengan skor tertinggi menjadi kepribadian utama.</li>
+            <li>
+              Jika skor tertinggi sama, semua kategori yang seri ditampilkan sebagai kategori
+              dominan.
+            </li>
+          </ol>
+
+          <p class="formula">Persentase = (Skor kategori ÷ Total seluruh skor) × 100%</p>
+
+          <h3>Contoh</h3>
+          <div class="table-wrap">
+            <table class="example-table">
+              <thead>
+                <tr>
+                  <th>Kategori</th>
+                  <th>Skor</th>
+                  <th>Perhitungan</th>
+                  <th>Persentase</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>👑 The Leader</td>
+                  <td>3</td>
+                  <td>3 ÷ 16 × 100%</td>
+                  <td><strong>19%</strong></td>
+                </tr>
+                <tr class="highlight">
+                  <td>🧠 The Thinker</td>
+                  <td>6</td>
+                  <td>6 ÷ 16 × 100%</td>
+                  <td><strong>38%</strong></td>
+                </tr>
+                <tr>
+                  <td>🎨 The Creator</td>
+                  <td>4</td>
+                  <td>4 ÷ 16 × 100%</td>
+                  <td><strong>25%</strong></td>
+                </tr>
+                <tr>
+                  <td>💚 The Empath</td>
+                  <td>3</td>
+                  <td>3 ÷ 16 × 100%</td>
+                  <td><strong>19%</strong></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="muted small">
+            Pada contoh ini skor tertinggi adalah The Thinker (6 poin), sehingga menjadi hasil
+            utama. Persentase dibulatkan ke bilangan bulat, jadi totalnya bisa berbeda 1%.
+          </p>
+        </section>
+
+        <section class="prose-card notice">
+          <h2>Penting untuk diketahui</h2>
+          <p>
+            Hasil kuis ini adalah <strong>kuis eksplorasi karakter</strong> untuk hiburan dan
+            refleksi diri. Kuis ini <strong>bukan diagnosis psikologis</strong> dan bukan pengganti
+            tes yang dilakukan psikolog profesional. Kecenderungan seseorang bisa berubah sesuai
+            situasi dan waktu.
+          </p>
+          <p>
+            Hasil terakhirmu hanya disimpan di browser perangkatmu sendiri (LocalStorage) dan tidak
+            dikirim ke server mana pun.
+          </p>
+        </section>
+
+        <section class="prose-card">
+          <h2>Teknologi</h2>
+          <p>HTML, CSS, dan JavaScript biasa. Grafik digambar dengan SVG dan CSS.</p>
+        </section>
+
+        <div class="result-actions">
+          <a class="btn btn-primary btn-lg" href="quiz.html">Mulai Kuis</a>
+          <a class="btn btn-ghost" href="index.html">Kembali ke Beranda</a>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer">
+      Personality Quiz – kuis eksplorasi karakter untuk hiburan dan refleksi diri, bukan
+      diagnosis psikologis.
+    </footer>
+  </body>
+</html>

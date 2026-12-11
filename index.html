@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Personality Quiz – Discover Your Character. Kuis eksplorasi karakter: Leader, Thinker, Creator, atau Empath?"
+    />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%A7%AD%3C/text%3E%3C/svg%3E"
+    />
+    <title>Personality Quiz – Discover Your Character</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- Menu navigasi (hyperlink antarhalaman). Sama di setiap halaman. -->
+    <header class="navbar">
+      <div class="navbar-inner">
+        <a class="brand" href="index.html" aria-label="Kembali ke beranda">
+          <span class="brand-icon" aria-hidden="true">🧭</span>
+          <span class="brand-text">Personality Quiz</span>
+        </a>
+        <nav class="nav-links" aria-label="Menu utama">
+          <a class="nav-link active" href="index.html" aria-current="page">Beranda</a>
+          <a class="nav-link" href="quiz.html">Kuis</a>
+          <a class="nav-link" href="about.html">Tentang</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="page">
+      <div class="home">
+        <section class="hero">
+          <span class="eyebrow">Kuis eksplorasi karakter</span>
+          <h1>
+            Personality Quiz
+            <span class="hero-sub">Discover Your Character</span>
+          </h1>
+          <p class="hero-text">
+            Jawab <span class="question-count">16</span> pertanyaan singkat tentang kebiasaanmu
+            sehari-hari, lalu temukan apakah kecenderunganmu lebih dekat dengan Leader, Thinker,
+            Creator, atau Empath.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary btn-lg" href="quiz.html">Start Quiz →</a>
+          </div>
+          <p class="hero-hint">Sekitar 3–5 menit · tanpa daftar akun</p>
+        </section>
+
+        <!-- Kartu ini tersembunyi; home.js menampilkannya jika ada hasil tersimpan. -->
+        <section class="last-result" id="last-result" aria-label="Hasil kuis terakhir" hidden>
+          <div>
+            <p class="last-result-title">Hasil terakhirmu</p>
+            <p class="last-result-body">
+              <span id="last-result-name"></span><span class="muted" id="last-result-date"></span>
+            </p>
+          </div>
+          <div class="last-result-actions">
+            <a class="btn btn-soft" id="last-result-link" href="result.html">Lihat lagi</a>
+            <button type="button" class="btn btn-ghost" id="clear-last">Hapus</button>
+          </div>
+        </section>
+
+        <section aria-labelledby="how-title">
+          <h2 id="how-title" class="section-title">Cara kerjanya</h2>
+          <div class="steps">
+            <div class="step">
+              <span class="step-number">1</span>
+              <h3>Jawab pertanyaan</h3>
+              <p>
+                Ada <span class="question-count">16</span> situasi sehari-hari. Pilih satu jawaban
+                yang paling menggambarkan dirimu.
+              </p>
+            </div>
+            <div class="step">
+              <span class="step-number">2</span>
+              <h3>Skor dihitung</h3>
+              <p>Setiap jawaban menambah 1 poin untuk satu kategori kepribadian.</p>
+            </div>
+            <div class="step">
+              <span class="step-number">3</span>
+              <h3>Lihat hasilnya</h3>
+              <p>Dapatkan kategori utama, persentase, grafik, dan saran pengembangan diri.</p>
+            </div>
+          </div>
+        </section>
+
+        <section aria-labelledby="types-title">
+          <h2 id="types-title" class="section-title">Empat kategori kepribadian</h2>
+          <div class="category-grid">
+            <article class="category-card" style="--accent: #d9480f; --accent-soft: #fff0e6">
+              <span class="category-icon" aria-hidden="true">👑</span>
+              <h3>The Leader</h3>
+              <p>Berani memimpin, siap bergerak.</p>
+            </article>
+            <article class="category-card" style="--accent: #1971c2; --accent-soft: #e7f1fb">
+              <span class="category-icon" aria-hidden="true">🧠</span>
+              <h3>The Thinker</h3>
+              <p>Menimbang, menganalisis, lalu menjawab.</p>
+            </article>
+            <article class="category-card" style="--accent: #9c36b5; --accent-soft: #f6ebfa">
+              <span class="category-icon" aria-hidden="true">🎨</span>
+              <h3>The Creator</h3>
+              <p>Selalu ada ide baru untuk dicoba.</p>
+            </article>
+            <article class="category-card" style="--accent: #2b8a3e; --accent-soft: #e9f6ec">
+              <span class="category-icon" aria-hidden="true">💚</span>
+              <h3>The Empath</h3>
+              <p>Peka, peduli, dan hadir untuk orang lain.</p>
+            </article>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="footer">
+      Personality Quiz – kuis eksplorasi karakter untuk hiburan dan refleksi diri, bukan
+      diagnosis psikologis.
+    </footer>
+
+    <!-- Urutan pemuatan penting: data dulu, lalu logika, lalu skrip halaman. -->
+    <script src="js/personalities.js"></script>
+    <script src="js/questions.js"></script>
+    <script src="js/scoring.js"></script>
+    <script src="js/storage.js"></script>
+    <script src="js/home.js"></script>
+  </body>
+</html>

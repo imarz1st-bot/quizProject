@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%A7%AD%3C/text%3E%3C/svg%3E"
+    />
+    <title>Kuis – Personality Quiz</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="navbar-inner">
+        <a class="brand" href="index.html" aria-label="Kembali ke beranda">
+          <span class="brand-icon" aria-hidden="true">🧭</span>
+          <span class="brand-text">Personality Quiz</span>
+        </a>
+        <nav class="nav-links" aria-label="Menu utama">
+          <a class="nav-link" href="index.html">Beranda</a>
+          <!-- href="#" agar tidak sengaja mereset kuis yang sedang dikerjakan -->
+          <a class="nav-link active" href="#" aria-current="page">Kuis</a>
+          <a class="nav-link" href="about.html">Tentang</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="page">
+      <div class="quiz">
+        <!-- Progress bar: isinya diatur oleh js/quiz.js -->
+        <div class="progress">
+          <div class="progress-meta">
+            <span id="progress-text">0 dari 16 terjawab</span>
+            <span id="progress-percent">0%</span>
+          </div>
+          <div
+            class="progress-track"
+            id="progress-track"
+            role="progressbar"
+            aria-label="Progres kuis"
+            aria-valuemin="0"
+            aria-valuemax="16"
+            aria-valuenow="0"
+          >
+            <div class="progress-fill" id="progress-fill" style="width: 0%"></div>
+          </div>
+        </div>
+
+        <!-- Pertanyaan dan pilihan jawaban dimasukkan di sini oleh js/quiz.js -->
+        <div id="question-area"></div>
+
+        <div class="quiz-actions">
+          <button type="button" class="btn btn-ghost" id="prev-btn">← Previous</button>
+          <button type="button" class="btn btn-primary" id="next-btn">Next →</button>
+        </div>
+
+        <p class="quiz-hint" id="quiz-hint">Pilih satu jawaban untuk melanjutkan.</p>
+
+        <!-- Tombol nomor pertanyaan dibuat oleh js/quiz.js -->
+        <nav class="question-dots" id="question-dots" aria-label="Navigasi pertanyaan"></nav>
+
+        <noscript>
+          <p class="disclaimer">Kuis ini membutuhkan JavaScript. Aktifkan JavaScript di browser kamu.</p>
+        </noscript>
+      </div>
+    </main>
+
+    <footer class="footer">
+      Personality Quiz – kuis eksplorasi karakter untuk hiburan dan refleksi diri, bukan
+      diagnosis psikologis.
+    </footer>
+
+    <script src="js/personalities.js"></script>
+    <script src="js/questions.js"></script>
+    <script src="js/scoring.js"></script>
+    <script src="js/storage.js"></script>
+    <script src="js/quiz.js"></script>
+  </body>
+</html>

@@ -1,0 +1,1 @@
+tampan dan pemberani
